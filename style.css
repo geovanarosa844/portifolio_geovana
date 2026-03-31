@@ -1,0 +1,119 @@
+/* ESTILIZAÇÃO PADRÃO PARA TODA A PÁGINA */
+body,td,th
+{
+   font-family:Didot, serif ;
+   font-size: 19px;
+   color: rgb(184, 125, 233);
+   text-align: center;
+}
+body
+{
+    background-color: rgb(0, 0, 0);
+    
+}
+img
+{
+    width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+   display: block;
+  margin: 0 auto;
+}
+/* ESTILIZAÇÃO DO MENU */
+#menu
+{
+    text-align: center;
+    padding-top:15px;
+}
+#menu p
+{
+ font-size: 35px;
+ margin-top: 0px;
+ margin-bottom: 10px;
+}
+#menu p a
+{
+   font-weight:bolder; 
+   color: rgb(193, 144, 242);
+   text-decoration: none;
+   margin: 10px;
+   
+} 
+
+#menu p a:hover
+{
+   background: #d4bbe1; 
+   color: rgb(159, 90, 223);   
+}
+/* DEOCORAÇÃO DOS LINKS */
+a:link
+{
+    color: aliceblue;
+    font-weight:bold ;
+    text-decoration: none;
+}
+a:hover
+{
+    text-decoration: underline;
+    color: rgb(190, 150, 227);
+}
+a:visited
+{
+    text-decoration:none ;
+}
+a:active
+{
+    text-decoration: none;
+}
+/* DECORAÇÃO DOS h1,h2,h3 */
+h1
+{
+    font-size: 40px;
+    margin-bottom: 0px;
+}    
+h2
+{
+    font-size: 30px;
+    padding: 5px;
+    margin-top: 0px;
+}
+h3
+{
+    font-size:20px ;
+    font-weight: normal;
+    border-bottom: 3px solid;
+    width: 800px;
+    text-align: center;
+}
+/* ESTILIZAÇÃO DA DIV TÍTULO */
+
+#titulo
+{
+    padding-right: 15px;
+    padding-left: 15px;
+}
+#conteudo
+{
+    margin-left: 300px;
+    margin-right: 300px;
+}
+#conteudo p a
+{
+    color: rgb(168, 127, 245);
+}
+#conteudo p a:hover
+{
+    color: rgb(129, 66, 188);
+}
+#conteudo ul li
+{
+    list-style: none;
+}
+hr{
+  width: 50%;   /* comprimento */
+  height: 3px;  /* espessura */
+  border: none;
+  background-color: rgb(195, 113, 236);
+  text-align: center;
+}
